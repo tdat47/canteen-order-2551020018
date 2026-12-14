@@ -66,6 +66,8 @@ def thanh_toan(tien_khach_dua):
                 break
 
     gio_hang.clear()
+    return tien_khach_dua - tong_thanh_toan
+
 
 
 
